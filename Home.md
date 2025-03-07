@@ -1,1 +1,1 @@
-Welcome to the biscuirt wiki!
+Welcome to the Biscuirt Wiki!
